@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+    <title>Title</title>
+</head>
+<body>
+
+<form id="BookingForm" novalidate>
+    <h3>Booking a Room</h3>
+
+    <div class="form-group">
+        <label>First Name</label>
+        <input type="text" id="firstName" required>
+    </div>
+    <div class="form-group">
+        <label>Last Name</label>
+        <input type="text" id="lastName" required>
+    </div>
+    <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="ph_no" minlength="10" maxlength="10" pattern="[0-9]{10}" inputmode="numeric" required>
+    </div>
+    <div class="form-group">
+        <label>Room Number</label>
+        <select id="room_no" required>
+            <option value="" disabled selected>Select a room</option>
+        </select>
+    </div>
+
+    <div class="form-group room-detail-readout">
+        <div>
+            <label>Floor</label>
+            <input type="text" id="selected_room_floor" readonly>
+        </div>
+        <div>
+            <label>Price / night</label>
+            <input type="text" id="selected_room_price" readonly>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Check-In Date</label>
+        <input type="date" id="ckin_date" required>
+    </div>
+    <div class="form-group">
+        <label>Check-Out Date</label>
+        <input type="date" id="ckout_date" required>
+    </div>
+
+    <button type="submit" class="book_submit">Book Room</button>
+</form>
+</body>
+</html>
